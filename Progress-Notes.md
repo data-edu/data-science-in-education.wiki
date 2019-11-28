@@ -33,7 +33,7 @@ Walkthrough 2: Gradebook Analysis
 Walkthrough 3: Machine Learning Techniques for Analyzing Survey Data  
 3  
 
-Walkthrough 4: Network Analysis 
+Walkthrough 4: Network Analysis  
 2  
 
 Walkthrough 5: Working with Aggregate Data  
