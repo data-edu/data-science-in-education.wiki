@@ -12,47 +12,47 @@ Revised: November 27, 2019
 Introduction  
 4  
 
-How to Use  
+How to use  
 3  
 
-Role of the Data Scientist in Education  
+Role of the data scientist in education  
 2   
 
-Unique Data Science Challenges in Education  
+Unique Data science challenges in education  
 3  
 
-Foundational Skills  
+Foundational skills  
 2  
 
-Walkthrough 1: Student Motivation Survey Analysis  
+Walkthrough 1: Multi-level models on survey analysis  
 3  
 
-Walkthrough 2: Gradebook Analysis  
+Walkthrough 2: Gradebook analysis  
 2
 
-Walkthrough 3: Machine Learning Techniques for Analyzing Survey Data  
+Walkthrough 3: Machine learning techniques for analyzing survey data  
 3  
 
-Walkthrough 4: Network Analysis  
+Walkthrough 4: Network analysis  
 2  
 
-Walkthrough 5: Working with Aggregate Data  
+Walkthrough 5: Working with aggregate data  
 4  
 
-Walkthrough 6: Longitudinal Analysis of Special Education Data  
+Walkthrough 6: Longitudinal analysis of special education data  
 4  
 
-Walkthrough 7: Text Analysis of Tweets from a Learning Community  
+Walkthrough 7: Text analysis of tidytuesday learning community tweets  
 2    
 
-Introducing Data Science Skills to Your Education Job  
+Introducing data science skills to your education job  
 4  
 
-Teaching Data Science to Others  
+Teaching data science to others  
 2  
 
-Establishing a Learning Routine  
+Establishing a learning routine  
 4  
 
-Additional Resources  
+Additional resources  
 4   
