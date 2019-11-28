@@ -18,7 +18,7 @@ How to use
 Role of the data scientist in education  
 2   
 
-Unique Data science challenges in education  
+Unique data science challenges in education  
 3  
 
 Foundational skills  
